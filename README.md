@@ -1,4 +1,4 @@
-# F1 Pit Stop Optimization Model
+[# F1 Pit Stop Optimization Model
 The F1 Pit Stop Optimizer is a Machine Learning project that predicts whether an Formula 1 driver should make a pit stop on the next lap. The project processes raw Jolpica F1 CSV data from the 2022-2025 seasons and uses a random forest classifier to predict the next pit stop.
 
 The project also includes a Streamlit demo where users can select a season, Grand Prix, and driver to see the model's predictions and compare them with that actually happened.
@@ -147,3 +147,4 @@ Finally, launch the Streamlit application. Run:
 `streamlit run app.py`
 
 The Streamlit dashboard should then open in your browser.
+](https://github.com/nerdyCaesar?tab=repositories)
